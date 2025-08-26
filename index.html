@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<!-- Informa ao navegador que o documento usa HTML5 -->
+
+<html lang="pt-BR">
+<!-- Define o idioma principal como português do Brasil -->
+
+<head>
+  <meta charset="UTF-8">
+  <!-- Define a codificação de caracteres como UTF-8, essencial para acentos e caracteres especiais -->
+
+  <title>Lanchonete Escolar</title>
+  <!-- Título da aba do navegador -->
+
+  <style>
+    /* Início da área de estilos CSS */
+
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap');
+    /* Importa a fonte Montserrat com pesos 400 (normal) e 600 (semi-negrito) do Google Fonts */
+
+    body {
+      margin: 0;
+      /* Remove margens padrão do navegador */
+      font-family: 'Montserrat', sans-serif;
+      /* Define a fonte principal da página */
+      background-color: #fff3e0;
+      /* Cor de fundo clara, tom pastel */
+      color: #4e342e;
+      /* Cor padrão do texto, marrom escuro */
+    }
+
+    header {
+      background-color: #ff7043;
+      /* Cor de fundo do cabeçalho, laranja vibrante */
+      padding: 30px 20px;
+      /* Espaçamento interno do cabeçalho */
+      text-align: center;
+      /* Centraliza o conteúdo horizontalmente */
+      color: white;
+      /* Cor do texto no cabeçalho */
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      /* Adiciona sombra para dar profundidade */
+    }
+
+    header h1 {
+      margin: 0;
+      /* Remove margem do título principal */
+      font-size: 2.8em;
+      /* Define tamanho grande para o título */
+    }
+
+    section {
+      padding: 40px 20px;
+      /* Espaçamento interno das seções */
+    }
+
+    section h2 {
+      font-size: 2em;
+      /* Tamanho do subtítulo */
+      color: #d84315;
+      /* Cor do subtítulo, tom de laranja escuro */
+      margin-bottom: 20px;
+      /* Espaço abaixo do subtítulo */
+      border-bottom: 2px solid #ffccbc;
+      /* Linha decorativa abaixo do subtítulo */
+      padding-bottom: 5px;
+      /* Espaço entre o texto e a linha */
+    }
+
+    .container {
+      display: grid;
+      /* Usa layout em grade para os cards */
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      /* Cria colunas responsivas com largura mínima de 220px */
+      gap: 20px;
+      /* Espaço entre os cards */
+    }
+
+    .card {
+      background-color: #ffffff;
+      /* Fundo branco para os cards */
+      border-radius: 12px;
+      /* Cantos arredondados */
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+      /* Sombra leve para destacar os cards */
+      overflow: hidden;
+      /* Esconde conteúdo que ultrapasse os limites */
+      transition: transform 0.3s ease;
+      /* Animação suave ao interagir */
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      /* Move o card levemente para cima ao passar o mouse */
+    }
+
+    .card img {
+      width: 100%;
+      /* Imagem ocupa toda a largura do card */
+      height: 160px;
+      /* Altura fixa */
+      object-fit: cover;
+      /* Garante que a imagem cubra o espaço sem distorcer */
+    }
+
+    .card-content {
+      padding: 15px;
+      /* Espaçamento interno do conteúdo do card */
+    }
+
+    .card-content h3 {
+      margin: 0;
+      /* Remove margem do título do card */
+      font-size: 1.2em;
+      /* Tamanho da fonte do título */
+      color: #d84315;
+      /* Cor do título */
+    }
+
+    .card-content p {
+      margin: 5px 0 0;
+      /* Margem acima do parágrafo */
+      font-size: 0.95em;
+      /* Tamanho da fonte do parágrafo */
+      color: #6d4c41;
+      /* Cor do texto do parágrafo */
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Início do corpo da página -->
+
+  <header>
+    <!-- Cabeçalho da página -->
+    <h1>🍽️ Lanchonete Escolar</h1>
+    <!-- Título principal da página -->
+    <p>Escolha sua delícia favorita!</p>
+    <!-- Subtítulo ou slogan -->
+  </header>
+
+  <section>
+    <!-- Seção de Doces e Sobremesas -->
+    <h2>🍭 Doces e Sobremesas</h2>
+    <!-- Título da seção -->
+
+    <div class="container">
+      <!-- Container dos cards -->
+
+      <div class="card">
+        <!-- Card 1 -->
+        <img src="bolo.png" alt="Pedaço de bolo">
+        <!-- Imagem do item -->
+        <div class="card-content">
+          <h3>Pedaço de bolo</h3>
+          <!-- Nome do item -->
+          <p>Doce</p>
+          <!-- Categoria do item -->
+        </div>
+      </div>
+
+      <!-- Os próximos cards seguem a mesma estrutura -->
+
+      <div class="card">
+        <img src="morango.png" alt="Morango do amor">
+        <div class="card-content">
+          <h3>Morango do amor</h3>
+          <p>Doce</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="chupchup.png" alt="Chup-chup">
+        <div class="card-content">
+          <h3>Chup-chup</h3>
+          <p>Doce</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="cocke.png" alt="Cookie">
+        <div class="card-content">
+          <h3>Cookie</h3>
+          <p>Doce</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <!-- Seção de Salgados e Lanches -->
+    <h2>🌭 Salgados e Lanches</h2>
+
+    <div class="container">
+      <!-- Cards de salgados seguem a mesma estrutura -->
+
+      <div class="card">
+        <img src="salgado-presunto-queijo-salsicha.jpg" alt="Presunto, queijo e salsicha">
+        <div class="card-content">
+          <h3>Presunto, queijo e salsicha</h3>
+          <p>Salgado</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="dogao.jpg" alt="Dogão">
+        <div class="card-content">
+          <h3>Dogão</h3>
+          <p>Salgado</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="barca.jpg" alt="Barca">
+        <div class="card-content">
+          <h3>Barca</h3>
+          <p>Salgado</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="salgado-pizza.jpg" alt="Salgado de pizza">
+        <div class="card-content">
+          <h3>Salgado de pizza</h3>
+          <p>Salgado</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
